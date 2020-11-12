@@ -16,3 +16,8 @@ Group ID : #25
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
 **Definition of Done**
+* Il codice deve essere scritto e approvato da tutti i membri del gruppo
+* Il codice deve essere adeguatamente commentato 
+* Il codice deve essere testato con esito positivo per tutte le sue funzionalità
+* Il codice deve essere "committato" e "mergiato" con git
+* Per ciò che avanza da un task va creata una nuova card "To do"
