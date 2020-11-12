@@ -16,7 +16,7 @@
 
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
-**Definition of Done**
+**Definizione di Done**
 * Il codice deve essere scritto e approvato da tutti i membri del gruppo
 * Il codice deve essere adeguatamente commentato 
 * Il codice deve essere testato con esito positivo per tutte le sue funzionalità
