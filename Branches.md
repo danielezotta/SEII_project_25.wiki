@@ -6,4 +6,4 @@
 
 * ### us3/logout
 
-* ### us4/viewproduct
+* ### us4/viewproducts
