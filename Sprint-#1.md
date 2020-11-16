@@ -22,3 +22,8 @@
 > 1. 
 > 2. 
 > 3. 
+
+**Daniele Zotta:**
+> 1. Creato user model e aggiornato la parte Design API 
+> 2. Fare la parte REST e db
+> 3. Capire la metodi per la generazione token
