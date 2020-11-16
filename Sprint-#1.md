@@ -11,3 +11,9 @@
 > 1. Studio mongodb con esempi
 > 2. Completamento parte database utenti e autenticazione
 > 3. Problemi con passaggio dati mongodb
+
+### 16/11/2020
+**Daniele Dalla Rosa:**
+> 1. Creato db prodotti, pagina lista prodotti basilare
+> 2. Creare pagina dettagli prodotti e migliorare UI
+> 3. Difficoltà nella comprensione della comunicazione tra API e db
