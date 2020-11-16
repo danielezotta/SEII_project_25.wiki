@@ -17,3 +17,8 @@
 > 1. Creato db prodotti, pagina lista prodotti basilare
 > 2. Creare pagina dettagli prodotti e migliorare UI
 > 3. Difficoltà nella comprensione della comunicazione tra API e db
+
+**Alex Strappazzon:**
+> 1. 
+> 2. 
+> 3. 
