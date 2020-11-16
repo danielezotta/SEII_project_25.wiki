@@ -24,8 +24,8 @@
 > 3.
 
 **Giuseppe Lamorgese:**
-> 1. Implementazione metodo 'aggiungere prodotto in vendita' e gestione autenticazione
-> 2. Testare alcuni casi particolari per l'aggiunta dei prodotti e implementazioni metodi 'modifica prodotto' e 'elimina prodotto'
+> 1. Creato product model, Implementazione metodo 'aggiungere prodotto in vendita' e gestione autenticazione
+> 2. Testare alcuni casi particolari per l'aggiunta dei prodotti, committare le modifiche di oggi dopo gli utlimi testing e implementare metodi 'modifica prodotto' e 'elimina prodotto'
 > 3. Alcuni piccoli problemi con postman
 
 **Daniele Zotta:**
