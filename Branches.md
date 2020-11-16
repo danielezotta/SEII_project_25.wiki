@@ -1,9 +1,13 @@
 # Lista dei branch
 
-* ### us1/signup
+* ### users
+User story 1, 2, 3
 
-* ### us2/login
+* ### viewproducts
+User story 4
 
-* ### us3/logout
+* ### buyproduct
+User story 5
 
-* ### us4/viewproducts
+* ### sellproduct
+User story 6
