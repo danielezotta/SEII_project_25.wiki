@@ -21,7 +21,12 @@
 **Alex Strappazzon:**
 > 1. 
 > 2. 
-> 3. 
+> 3.
+
+**Giuseppe Lamorgese:**
+> 1. Implementazione metodo 'aggiungere prodotto in vendita' e gestione autenticazione
+> 2. Testare alcuni casi particolari per l'aggiunta dei prodotti e implementazioni metodi 'modifica prodotto' e 'elimina prodotto'
+> 3. Alcuni piccoli problemi con postman
 
 **Daniele Zotta:**
 > 1. Creato user model e aggiornato la parte Design API 
