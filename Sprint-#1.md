@@ -32,3 +32,9 @@
 > 1. Creato user model e aggiornato la parte Design API 
 > 2. Fare la parte REST e db
 > 3. Capire la metodi per la generazione token
+
+### 17/11/2020
+**Daniele Dalla Rosa**
+> 1. Creata pagina dettagli prodotti, fatti alcune prove per UI (non presenti su github)
+> 2. Implementazione UI e testing
+> 3. Problemi nel frontend
