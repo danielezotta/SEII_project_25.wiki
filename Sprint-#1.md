@@ -34,17 +34,23 @@
 > 3. Capire la metodi per la generazione token
 
 ### 17/11/2020
-**Daniele Dalla Rosa**
+**Daniele Dalla Rosa:**
 > 1. Creata pagina dettagli prodotti, fatti alcune prove per UI (non presenti su github)
 > 2. Implementazione UI e testing
 > 3. Problemi nel frontend
+
+**Alex Strappazzon:**
+> 1. Creato api rest per comprare un prodotto
+> 2. Formatazzione data di un ordine, implementazione UI
+> 3. Problemi nel uso di Date e varie distrazioni utilizzo mongoose
+
+**Giuseppe Lamorgese:**
+> 1. Implementazione metodo 'aggiorna prodotto'
+> 2. Implementazione metodo 'elimina prodotto' e testing
+> 3. Problemi con le callback
 
 **Daniele Zotta:**
 > 1.
 > 2.
 > 3.
 
-**Giuseppe Lamorgese:**
-> 1. Implementazione metodo 'aggiorna prodotto'
-> 2. Implementazione metodo 'elimina prodotto' e testing
-> 3. Problemi con le callback
