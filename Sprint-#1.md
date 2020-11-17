@@ -19,9 +19,9 @@
 > 3. Difficoltà nella comprensione della comunicazione tra API e db
 
 **Alex Strappazzon:**
-> 1. 
-> 2. 
-> 3.
+> 1. Studio dell'identificazione dell'utente attraverso l'uso del token, prove con interazione database
+> 2. Creare api per comprare un prodotto solo da parte di utenti autenticati
+> 3. Problemi riguardo servizio windows MongoDB
 
 **Giuseppe Lamorgese:**
 > 1. Creato product model, Implementazione metodo 'aggiungere prodotto in vendita' e gestione autenticazione
