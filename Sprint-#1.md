@@ -50,7 +50,7 @@
 > 3. Problemi con le callback
 
 **Daniele Zotta:**
-> 1.
-> 2.
-> 3.
+> 1. Creata parte db e REST per utenti
+> 2. Creazione interfaccia UI
+> 3. Problemi con modifica JSON e oggetti
 
