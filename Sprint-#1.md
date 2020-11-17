@@ -43,3 +43,8 @@
 > 1.
 > 2.
 > 3.
+
+**Giuseppe Lamorgese:**
+> 1. Implementazione metodo 'aggiorna prodotto'
+> 2. Implementazione metodo 'elimina prodotto' e testing
+> 3. Problemi con le callback
