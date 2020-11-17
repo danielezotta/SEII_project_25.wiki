@@ -38,3 +38,8 @@
 > 1. Creata pagina dettagli prodotti, fatti alcune prove per UI (non presenti su github)
 > 2. Implementazione UI e testing
 > 3. Problemi nel frontend
+
+**Daniele Zotta:**
+> 1.
+> 2.
+> 3.
