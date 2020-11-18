@@ -64,3 +64,8 @@
 > 1. Implementata UI pagina lista prodotti con Bootstrap 4.5, ricerche su metodi di includere file parziali HTML
 > 2. Implementare UI pagina dettagli prodotti, testing
 > 3. Problemi con implementazione Bootstrap per la rappresentazione dei dati ricevuti dalla API, problemi nella ricerca di un metodo di includere parziali HTML
+
+**Daniele Zotta:**
+> 1. Creata pagina login e parte Javascript
+> 2. Creare pagina registrazione
+> 3. Problemi con Bootstrap e gestione errori fetch
