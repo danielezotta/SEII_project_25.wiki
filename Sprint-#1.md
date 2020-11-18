@@ -55,15 +55,20 @@
 > 3. Problemi con modifica JSON e oggetti
 
 ### 18/11/2020
-**Giuseppe Lamorgese:**
-> 1. Implementazione metodo 'elimina prodotto', gestione errori e casi particolari di input e studio del testing
-> 2. Implementazione testing
-> 3. Problemi con alcuni casi partcolari di input alle funzioni 'aggiorna prodotto' e 'elimina prodotto'
-
 **Daniele Dalla Rosa:**
 > 1. Implementata UI pagina lista prodotti con Bootstrap 4.5, ricerche su metodi di includere file parziali HTML
 > 2. Implementare UI pagina dettagli prodotti, testing
 > 3. Problemi con implementazione Bootstrap per la rappresentazione dei dati ricevuti dalla API, problemi nella ricerca di un metodo di includere parziali HTML
+
+**Alex Strappazzon:**
+> 1. Prima implementazione UI per iserimento e conferma ordine
+> 2. Gestione input, pagina informazioni ordine
+> 3. Problemi con formatazione data e piccoli problemi moongose e uso fetch
+
+**Giuseppe Lamorgese:**
+> 1. Implementazione metodo 'elimina prodotto', gestione errori e casi particolari di input e studio del testing
+> 2. Implementazione testing
+> 3. Problemi con alcuni casi partcolari di input alle funzioni 'aggiorna prodotto' e 'elimina prodotto'
 
 **Daniele Zotta:**
 > 1. Creata pagina login e parte Javascript
