@@ -59,3 +59,8 @@
 > 1. Implementazione metodo 'elimina prodotto', gestione errori e casi particolari di input e studio del testing
 > 2. Implementazione testing
 > 3. Problemi con alcuni casi partcolari di input alle funzioni 'aggiorna prodotto' e 'elimina prodotto'
+
+**Daniele Dalla Rosa:**
+> 1. Implementata UI pagina lista prodotti con Bootstrap 4.5, ricerche su metodi di includere file parziali HTML
+> 2. Implementare UI pagina dettagli prodotti, testing
+> 3. Problemi con implementazione Bootstrap per la rappresentazione dei dati ricevuti dalla API, problemi nella ricerca di un metodo di includere parziali HTML
