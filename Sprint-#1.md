@@ -54,3 +54,8 @@
 > 2. Creazione interfaccia UI
 > 3. Problemi con modifica JSON e oggetti
 
+### 18/11/2020
+**Giuseppe Lamorgese:**
+> 1. Implementazione metodo 'elimina prodotto' e studio del testing
+> 2. Implementazione testing
+> 3. Problemi con alcuni casi partcolari di input alle funzioni 'aggiorna prodotto' e 'elimina prodotto'
