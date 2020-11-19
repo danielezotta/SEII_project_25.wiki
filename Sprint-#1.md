@@ -74,3 +74,9 @@
 > 1. Creata pagina login e parte Javascript
 > 2. Creare pagina registrazione
 > 3. Problemi con Bootstrap e gestione errori fetch
+
+### 19/11/2020
+**Daniele Dalla Rosa:**
+> 1. Implementata UI pagina dettagli prodotti con Bootstrap 4.5, ricerche su altri metodi di includere file parziali HTML, commento frontend
+> 2. testing
+> 3. Problemi nell'adattamento della parte di UI della lista dei prodotti ai prodotti singoli
