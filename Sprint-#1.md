@@ -80,3 +80,18 @@
 > 1. Implementata UI pagina dettagli prodotti con Bootstrap 4.5, ricerche su altri metodi di includere file parziali HTML, commento frontend
 > 2. testing
 > 3. Problemi nell'adattamento della parte di UI della lista dei prodotti ai prodotti singoli
+
+**Alex Strappazzon:**
+> 1. Implementato controllo dati, test api e pagina inserimento informazioni per ordine  con Bootstrap 4.5
+> 2. Feedback conferma acquisto
+> 3. Problemi di distrazione scrittura codice e data-dismiss Boostrap per chiusura alert 
+
+**Giuseppe Lamorgese:**
+> 1. 
+> 2. 
+> 3. 
+
+**Daniele Zotta:**
+> 1. 
+> 2. 
+> 3. 
