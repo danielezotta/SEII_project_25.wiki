@@ -92,6 +92,6 @@
 > 3. 
 
 **Daniele Zotta:**
-> 1. 
-> 2. 
-> 3. 
+> 1. Creata pagina di registrazione
+> 2. Pagina di logout
+> 3. Problemi con Javascript
