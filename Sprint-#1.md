@@ -87,9 +87,9 @@
 > 3. Problemi di distrazione scrittura codice e data-dismiss Boostrap per chiusura alert 
 
 **Giuseppe Lamorgese:**
-> 1. 
-> 2. 
-> 3. 
+> 1. Studio del testing e implentazione del metodo che testa l'aggiunta dei prodotti
+> 2. Completare il testing e realizzazione UI
+> 3. Problemi con jest sul metodo di testing dell'aggiunta dei prodotti
 
 **Daniele Zotta:**
 > 1. Creata pagina di registrazione
