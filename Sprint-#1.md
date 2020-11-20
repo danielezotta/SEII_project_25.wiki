@@ -95,3 +95,9 @@
 > 1. Creata pagina di registrazione
 > 2. Pagina di logout
 > 3. Problemi con Javascript
+
+### 20/11/2020
+**Tutto il team**
+> 1. Prove con il testing
+> 2. Effettuare il testing di tutte le parti
+> 3. Problemi con i test (errori di jest)
