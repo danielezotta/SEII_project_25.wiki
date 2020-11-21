@@ -103,6 +103,11 @@
 > 3. Problemi con i test (errori di jest)
 
 ### 21/11/2020
+**Alex Strappazzon:**
+> 1. Prove implementazione test di jest e uso di jest.spyOn
+> 2. Implementare tutti i possibili test rilevanti
+> 3. Difficolta compressione uso di jest
+
 **Giuseppe Lamorgese:**
 > 1. Implementazione del testing di tutte le api implementate
 > 2. Revisione del file testing e realizzazione di una UI di base
