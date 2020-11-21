@@ -107,3 +107,8 @@
 > 1. Implementazione del testing di tutte le api implementate
 > 2. Revisione del file testing e realizzazione di una UI di base
 > 3. Problemi con jest sul testing dell'eliminazione di una entry dato un id
+
+**Daniele Zotta:**
+> 1. Creata pagina di logout e modifica utente e proseguito testing
+> 2. Delete user
+> 3. Problemi con Jest, errori di headers (non risolto)
