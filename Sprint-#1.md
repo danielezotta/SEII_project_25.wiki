@@ -101,3 +101,9 @@
 > 1. Prove con il testing
 > 2. Effettuare il testing di tutte le parti
 > 3. Problemi con i test (errori di jest)
+
+### 21/11/2020
+**Giuseppe Lamorgese:**
+> 1. Implementazione del testing di tutte le api implementate
+> 2. Revisione del file testing e realizzazione di una UI di base
+> 3. Problemi con jest sul testing dell'eliminazione di una entry dato un id
