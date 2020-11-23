@@ -122,3 +122,14 @@
 > 1. Inizio testing lista prodotti
 > 2. Completamento testing lista prodotti
 > 3. Problemi con Jest
+
+### 23/11/2020
+**Giuseppe Lamorgese:**
+> 1. Implementazione del prototipo di interfaccia della vendita prodotti, effettuata documentazone apiary e mergiato branch sellProducts con il main
+> 2. Effettuare il deploy su Heroku
+> 3. Nessun problema
+
+
+
+
+
