@@ -117,3 +117,8 @@
 > 1. Creata pagina di logout e modifica utente e proseguito testing
 > 2. Delete user
 > 3. Problemi con Jest, errori di headers (non risolto)
+
+**Daniele Dalla Rosa:**
+> 1. Inizio testing lista prodotti
+> 2. Completamento testing lista prodotti
+> 3. Problemi con Jest
