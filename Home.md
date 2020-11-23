@@ -16,7 +16,6 @@
 * Beppe99993
 * danielezotta
 
-[Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
 **Variazioni rispetto a prima milestone**
 
