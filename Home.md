@@ -2,6 +2,8 @@
 
 **Group ID** : #25
 
+**GitHub repository** : [https://github.com/danielezotta/SEII_project_25](https://github.com/danielezotta/SEII_project_25)
+
 **Team members**
 * Alex Strappazzon
 * Daniele Dalla Rosa
@@ -22,7 +24,15 @@ Per il primo sprint ci siamo attenuti al documento della prima milestone, tranne
 
 **Architettura**
 
+![](https://drive.google.com/file/d/19VW6unsAu4oYTkiQOKErwatYii0HmCxK/view)
+
 **Organizzazione repository**
+
+* Nella cartella _models_ sono presenti i modelli per il database in mongodb.
+* Nella cartella _lib_ sono presenti i file relativi a connessione con il database, i vari middleware e i file Jest per il testing.
+* Nella cartella _static_ sono presenti i file relativi all'interfaccia con l'utente.
+* Il file _index.js_ inizializza il server e lo avvia.
+* Il file _oas3.yaml_ contiene le specifiche OpenApi 3.0 dell'API.
 
 **Strategia di branching**
 
