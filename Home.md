@@ -16,6 +16,10 @@
 
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
+**Strategia di branching**
+Ogni feature ha un proprio branch, che di conseguenza è collegato al membro che la sviluppa.
+Più dettagli sui branch sono visibili nella pagina dedicata [Branches](Branches)
+
 **Definizione di Done**
 * Il codice deve essere scritto e approvato da tutti i membri del gruppo
 * Il codice deve essere adeguatamente commentato 
