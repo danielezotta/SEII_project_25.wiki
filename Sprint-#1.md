@@ -1,11 +1,32 @@
-Goal Sprint #1
+### Goal Sprint #1
 
-Sprint Planning (Link allo Sprint#1 backlog, set up project board)
+Finish the first 6 user stories
 
-Sprint (dinamiche di gruppo: problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team organization; prescrizioni scrum; burndown chart Sprint#1, test cases)
+### Sprint Planning
 
-Product backlog refinement (backlog grooming)
+[Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
-Sprint Demo Nov 24 (link ad Heroku & how to demo per demo “offline”)
+[Project board](https://github.com/danielezotta/SEII_project_25/projects/1)
 
-Sprint Retrospective Nov 25 (commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali) 
+
+### Sprint
+
+I principali problemi che sono emersi, riguardano la ricerca di informazioni e la comprensione del materiale assegnato. Abbiamo risolto molto semplicemente confrontandoci durante i meeting, chiarificando tra noi le informazioni richieste. Ovviamente ci sono stati problemi di codice minori, che però mediante l'uso di strumenti di condivisione dello schermo abbiamo risolto velocemente.
+
+Nel team abbiamo suddiviso le user stories per ogni membro, decidendo in seguito creare e modificare file diversi (dove possibile), così da creare meno conflitti durante i merge.
+
+
+
+(dinamiche di gruppo: problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team; prescrizioni scrum; burndown chart Sprint#1, test cases)
+
+### Product backlog refinement 
+
+(backlog grooming)
+
+### Sprint Demo
+
+(link ad Heroku & how to demo per demo “offline”)
+
+### Sprint Retrospective
+
+(commenti generali finali sullo Sprint #1: cosa ha funzionato bene e cosa no, altri commenti finali) 
