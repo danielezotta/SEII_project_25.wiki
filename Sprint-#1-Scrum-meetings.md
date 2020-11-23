@@ -129,7 +129,7 @@
 > 2. Effettuare il deploy su Heroku
 > 3. Nessun problema
 
-
-
-
-
+**Daniele Zotta:**
+> 1. Completato merge con main
+> 2. Documentazione
+> 3. Difficoltà di comprensione della richiesta documentazione
