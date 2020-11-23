@@ -26,6 +26,7 @@ Nel team abbiamo suddiviso le user stories per ogni membro, decidendo in seguito
 ### Sprint Demo
 
 [Heroku](https://se2-project-25.herokuapp.com/)
+
 (link ad Heroku & how to demo per demo “offline”)
 
 ### Sprint Retrospective
