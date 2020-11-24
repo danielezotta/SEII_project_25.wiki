@@ -1,12 +1,12 @@
 ### Goal Sprint #1
 
-Finish the first 6 user stories
+Finire le prime user story per avere qualcosa di funzionante già al primo sprint.
 
 ### Sprint Planning
 
 [Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit?usp=sharing)
 
-[Project board](https://github.com/danielezotta/SEII_project_25/projects/1)
+[Project board](https://github.com/danielezotta/SEII_project_25/projects/1)  (vedere [info](Project-board-info))
 
 
 ### Sprint
