@@ -23,7 +23,7 @@ Per il primo sprint ci siamo attenuti al documento della prima milestone, tranne
 
 **Architettura**
 
-![](https://drive.google.com/file/d/19VW6unsAu4oYTkiQOKErwatYii0HmCxK/view)
+![](https://drive.google.com/file/d/19VW6unsAu4oYTkiQOKErwatYii0HmCxK)
 
 **Organizzazione repository**
 
