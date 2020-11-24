@@ -15,7 +15,7 @@ I principali problemi che sono emersi, riguardano la ricerca di informazioni e l
 
 Nel team abbiamo suddiviso le user stories per ogni membro, decidendo in seguito creare e modificare file diversi (dove possibile), così da creare meno conflitti durante i merge.
 
-![image](https://drive.google.com/uc?export=view&id=10-TF19rol27SqaH_A56d8t_nyE57JJ8a)
+![image](https://drive.google.com/uc?export=view&id=10-TF19rol27SqaH_A56d8t_nyE57JJ8a=250x)
 
 (dinamiche di gruppo: problemi emersi durante il daily scrum e come li avete risolti, team working, organizzazione del team; prescrizioni scrum; burndown chart Sprint#1, test cases)
 
