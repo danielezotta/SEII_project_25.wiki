@@ -1,13 +1,13 @@
 # Lista dei branch
 
-* ### users
+* ### users: danielezotta 
 User story 1, 2, 3
 
-* ### viewproducts
+* ### viewproducts: Dan77111
 User story 4
 
-* ### buyproduct
+* ### buyproduct: AStrap
 User story 5
 
-* ### sellproduct
+* ### sellproduct: Beppe99993
 User story 6
