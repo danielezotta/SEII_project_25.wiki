@@ -6,7 +6,7 @@ User story 1, 2, 3
 * ### viewproducts: Dan77111
 User story 4
 
-* ### buyproduct: AStrap
+* ### buyproduct/orders: AStrap
 User story 5
 
 * ### sellproduct: Beppe99993
