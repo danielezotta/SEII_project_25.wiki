@@ -17,6 +17,11 @@
 > 2. Completare la gestione del token
 > 3. Errori nella funzione di gestione del fetching dei parametri
 
+**Alex Strappazzon**
+> 1. Aggiunto attributo amount agli ordini e aggiustamento dei test a riguardo
+> 2. Cominciare funzione di aggiungere prodotti al carrello
+> 3. Problemi di sincronizzazione e ordini nei test
+
 ### 04/12/2020
 **Daniele Dalla Rosa:**
 > 1. Inizio lavoro sulla UI delle recensioni
@@ -27,3 +32,8 @@
 > 1. Completata la gestione del token e fixato il bug del fetching dei parametri
 > 2. Realizzazione API per la visualizzazione degli ordini e dei prodotti pubblicati da un utente
 > 3. Nessun problema
+
+**Alex Strappazzon**
+> 1. Aggiunto bottone per aggiungere un prodotto nel carrello
+> 2. Funzioni per controllare e vendere ogni prodotto nel carrello
+> 3. Problemi tra l'uso di bootstrap, javascript e HTML
