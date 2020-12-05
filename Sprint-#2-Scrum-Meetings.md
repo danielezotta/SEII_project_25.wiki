@@ -22,6 +22,11 @@
 > 2. Cominciare funzione di aggiungere prodotti al carrello
 > 3. Problemi di sincronizzazione e ordini nei test
 
+**Daniele Zotta**
+> 1. Finita parte REST carrello e aggiornata navbar
+> 2. Implementare DB
+> 3. Problemi nella gestione errori
+
 ### 04/12/2020
 **Daniele Dalla Rosa:**
 > 1. Inizio lavoro sulla UI delle recensioni
@@ -37,3 +42,17 @@
 > 1. Aggiunto bottone per aggiungere un prodotto nel carrello
 > 2. Funzioni per controllare e vendere ogni prodotto nel carrello
 > 3. Problemi tra l'uso di bootstrap, javascript e HTML
+
+**Daniele Zotta**
+> 1. Implementato DB e iniziata UI carrello
+> 2. Modifica e eliminazione carrello
+> 3. Problemi con cards e javascript
+
+### 05/12/2020
+
+
+
+**Daniele Zotta**
+> 1. Finita la parte grafica e aggiunti feedback
+> 2. Terminare modifica e eliminazione da carrello
+> 3. Errori in console di dubbia provenienza
