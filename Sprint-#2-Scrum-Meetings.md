@@ -69,3 +69,8 @@
 > 1. Creata la UI per la viusalizzazione dei prodotti messi in vendita da un utente e realizzata la parte di front-end dell'aggiornamento dei prodotti
 > 2. Implementare il front-end dell'eliminazione di un prodotto
 > 3. Qualche problema di poco conto su alcune funzioni javascript utilizzate
+
+**Daniele Zotta**
+> 1. Modificata navbar su richiesta team e funzione eliminazione
+> 2. Testare e finire eliminazione prodotto dal carrello
+> 3. Problemi con l'interazione tra il documento e javascript
