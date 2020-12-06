@@ -58,3 +58,14 @@
 > 1. Finita la parte grafica e aggiunti feedback
 > 2. Terminare modifica e eliminazione da carrello
 > 3. Errori in console di dubbia provenienza
+
+**Giuseppe Lamorgese:**
+> 1. Implementate le API per ottenere i prodotti pubblicati da un utente e gli ordini effettuati da un utente
+> 2. Creare la UI per visualizzare i prodotti messi in vendita da utente
+> 3. Nessun problema
+
+### 06/12/2020
+**Giuseppe Lamorgese:**
+> 1. Creata la UI per la viusalizzazione dei prodotti messi in vendita da un utente e realizzata la parte di front-end dell'aggiornamento dei prodotti
+> 2. Implementare il front-end dell'eliminazione di un prodotto
+> 3. Qualche problema di poco conto su alcune funzioni javascript utilizzate
