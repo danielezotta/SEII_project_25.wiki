@@ -49,8 +49,10 @@
 > 3. Problemi con cards e javascript
 
 ### 05/12/2020
-
-
+**Alex Strappazzon**
+> 1. Iniziata parte di acquisto carrello
+> 2. Aggiungere controlli dei prodotti non più disponibili
+> 3. Problemi con doppi invi di risposte da parte del server
 
 **Daniele Zotta**
 > 1. Finita la parte grafica e aggiunti feedback
