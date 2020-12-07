@@ -100,3 +100,8 @@
 > 1. Realizzato il front-end dell'eliminazione dei prodotti
 > 2. Realizzare il front-end degli ordini
 > 3. Alcuni problemi nel passare dei parametri ad una modal html
+
+**Daniele Zotta**
+> 1. Finita eliminazione e modifiche UI
+> 2. Aggiungere conferma eliminazione prodotto dal carrello
+> 3. Piccole difficoltà con gestione errori
