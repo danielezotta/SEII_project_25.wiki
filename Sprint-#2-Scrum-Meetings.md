@@ -95,3 +95,8 @@
 > 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
 > 2. Creare Test riguardo funzioni per POST e POST id
 > 3. Problemi con conflitti di bootstrap
+
+**Giuseppe Lamorgese:**
+> 1. Realizzato il front-end dell'eliminazione dei prodotti
+> 2. Realizzare il front-end degli ordini
+> 3. Alcuni problemi nel passare dei parametri ad una modal html
