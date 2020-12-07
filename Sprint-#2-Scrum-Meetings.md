@@ -79,3 +79,14 @@
 > 1. Modificata navbar su richiesta team e funzione eliminazione
 > 2. Testare e finire eliminazione prodotto dal carrello
 > 3. Problemi con l'interazione tra il documento e javascript
+
+### 07/12/2020
+**Daniele Dalla Rosa:**
+> 1.
+> 2.
+> 3.
+
+**Alex Strappazzon**
+> 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
+> 2. Creare Test riguardo funzioni per POST e POST id
+> 3. Problemi con conflitti di bootstrap
