@@ -64,6 +64,11 @@
 > 2. Terminare modifica e eliminazione da carrello
 > 3. Errori in console di dubbia provenienza
 
+**Daniele Dalla Rosa:**
+> 1. Continuato lavoro sull'UI delle review
+> 2. Terminare UI e richiedere autenticazione per review
+> 3. Problemi con CSS
+
 ### 06/12/2020
 **Giuseppe Lamorgese:**
 > 1. Creata la UI per la viusalizzazione dei prodotti messi in vendita da un utente e realizzata la parte di front-end dell'aggiornamento dei prodotti
@@ -82,9 +87,9 @@
 
 ### 07/12/2020
 **Daniele Dalla Rosa:**
-> 1.
-> 2.
-> 3.
+> 1. Completata autenticazione e UI review
+> 2. Creare test per POST e GET
+> 3. Problemi con gli oggetti node di javascript per l'UI
 
 **Alex Strappazzon**
 > 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
