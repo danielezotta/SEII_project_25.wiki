@@ -105,3 +105,9 @@
 > 1. Finita eliminazione e modifiche UI
 > 2. Aggiungere conferma eliminazione prodotto dal carrello
 > 3. Piccole difficoltà con gestione errori
+
+### 08/12/2020
+**Daniele Dalla Rosa:**
+> 1. Iniziato lavoro sui test delle review e aggiunta funzione API DELETE review
+> 2. Completare i test e implementare UI per DELETE review
+> 3. Problemi con i test
