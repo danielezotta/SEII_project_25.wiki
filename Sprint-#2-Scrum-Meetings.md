@@ -114,10 +114,15 @@
 
 **Alex Strappazzon**
 > 1. Fatto test per aggiunta di un prodotto nel carrello e dell'acquisto del prodotto
-> 2. Complettare e fare merge della parte del carrello 
+> 2. Completare e fare merge della parte del carrello 
 > 3. Problemi generalmente di distrazione
 
 **Giuseppe Lamorgese:**
 > 1. Realizzato il front-end della visualizzazione degli ordini e modificata l'eliminazione dei prodotti
 > 2. Realizzare il testing delle api
 > 3. Alcuni problemi nell'eseguire una put
+
+**Daniele Zotta**
+> 1. Terminata parte conferma eliminazione e aggiornamento totale
+> 2. Testing e merge carrello
+> 3. Problemi di passaggio parametri in javascript
