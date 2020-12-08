@@ -49,6 +49,11 @@
 > 3. Problemi con cards e javascript
 
 ### 05/12/2020
+**Daniele Dalla Rosa:**
+> 1. Continuato lavoro sull'UI delle review
+> 2. Terminare UI e richiedere autenticazione per review
+> 3. Problemi con CSS
+
 **Giuseppe Lamorgese:**
 > 1. Implementate le API per ottenere i prodotti pubblicati da un utente e gli ordini effettuati da un utente
 > 2. Creare la UI per visualizzare i prodotti messi in vendita da utente
@@ -63,11 +68,6 @@
 > 1. Finita la parte grafica e aggiunti feedback
 > 2. Terminare modifica e eliminazione da carrello
 > 3. Errori in console di dubbia provenienza
-
-**Daniele Dalla Rosa:**
-> 1. Continuato lavoro sull'UI delle review
-> 2. Terminare UI e richiedere autenticazione per review
-> 3. Problemi con CSS
 
 ### 06/12/2020
 **Giuseppe Lamorgese:**
@@ -91,15 +91,15 @@
 > 2. Creare test per POST e GET
 > 3. Problemi con gli oggetti node di javascript per l'UI
 
-**Alex Strappazzon**
-> 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
-> 2. Creare Test riguardo funzioni per POST e POST id
-> 3. Problemi con conflitti di bootstrap
-
 **Giuseppe Lamorgese:**
 > 1. Realizzato il front-end dell'eliminazione dei prodotti
 > 2. Realizzare il front-end degli ordini
 > 3. Alcuni problemi nel passare dei parametri ad una modal html
+
+**Alex Strappazzon**
+> 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
+> 2. Creare Test riguardo funzioni per POST e POST id
+> 3. Problemi con conflitti di bootstrap
 
 **Daniele Zotta**
 > 1. Finita eliminazione e modifiche UI
@@ -111,3 +111,8 @@
 > 1. Iniziato lavoro sui test delle review e aggiunta funzione API DELETE review
 > 2. Completare i test e implementare UI per DELETE review
 > 3. Problemi con i test
+
+**Alex Strappazzon**
+> 1. Fatto test per aggiunta di un prodotto nel carrello e dell'acquisto del prodotto
+> 2. Complettare e fare merge della parte del carrello 
+> 3. Problemi generalmente di distrazione
