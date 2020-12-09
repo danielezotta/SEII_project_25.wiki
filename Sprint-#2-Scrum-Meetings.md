@@ -132,3 +132,8 @@
 > 1. Completati test sulle review, piccole modifiche alla parte review dell' API
 > 2. Implementare UI per DELETE review, iniziare User Story modifica review
 > 3. Problemi con i test
+
+**Alex Strappazzon:**
+> 1. Completato test parte aggiunta prodotto nel carrello e acquisto prodotti nel carrello 
+> 2. Commentare in modo più chiaro le funzioni
+> 3. Problemi con i test
