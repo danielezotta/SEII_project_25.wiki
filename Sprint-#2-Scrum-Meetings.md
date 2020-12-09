@@ -126,3 +126,9 @@
 > 1. Terminata parte conferma eliminazione e aggiornamento totale
 > 2. Testing e merge carrello
 > 3. Problemi di passaggio parametri in javascript
+
+### 09/12/2020
+**Daniele Dalla Rosa:**
+> 1. Completati test sulle review, piccole modifiche alla parte review dell' API
+> 2. Implementare UI per DELETE review, iniziare User Story modifica review
+> 3. Problemi con i test
