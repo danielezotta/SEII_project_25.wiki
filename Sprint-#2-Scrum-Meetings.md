@@ -137,3 +137,8 @@
 > 1. Completato test parte aggiunta prodotto nel carrello e acquisto prodotti nel carrello 
 > 2. Commentare in modo più chiaro le funzioni
 > 3. Problemi con i test
+
+**Daniele Zotta**
+> 1. Iniziata parte di test
+> 2. Finire parte di test
+> 3. Adeguamento a supertest e errori di funzioni asincrone con timeout
