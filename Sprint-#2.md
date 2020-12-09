@@ -4,14 +4,14 @@ L'obiettivo del secondo sprint è di implementare tutte le funzionalità descrit
 
 ### Sprint Planning
 
-[Sprint backlog]()
+[Sprint backlog](https://docs.google.com/spreadsheets/d/1ixJjStMSpB7zBIHiyan_yoD8Bsiqa9n_WPt7PYzKQdM/edit#gid=1269211482)
 
 [Project board](https://github.com/danielezotta/SEII_project_25/projects/1)  (vedere [info](Project-board-info))
 
 
 ### Sprint
 
-[Test cases]()
+[Test cases](https://docs.google.com/spreadsheets/d/114qSnFoZfYATYUKHI6lyS8ZSSoSoursry6R5LsLv0I8/edit#gid=1195671412)
 
 ### Sprint Demo
 
