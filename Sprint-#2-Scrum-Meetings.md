@@ -142,3 +142,9 @@
 > 1. Iniziata parte di test
 > 2. Finire parte di test
 > 3. Adeguamento a supertest e errori di funzioni asincrone con timeout
+
+### 10/12/2020
+**Daniele Dalla Rosa:**
+> 1. Completati parte API e UI di review, completati test sulle review
+> 2. Commentare il codice
+> 3. Problemi con i test e con la modifica delle review
