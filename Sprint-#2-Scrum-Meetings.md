@@ -149,8 +149,18 @@
 > 2. Commentare il codice
 > 3. Problemi con i test e con la modifica delle review
 
+**Alex Strappazzon:**
+> 1. Controllo codice e commentare
+> 2. Merge con gli altri componenti del gruppo
+> 3. 
+
 ### 11/12/2020
 **Daniele Dalla Rosa:**
 > 1. Commentato il codice
 > 2. Fare il merge con gli altri componenti del gruppo
 > 3. 
+
+**Alex Strappazzon:**
+> 1. Ultiriori test UI/API e commenti
+> 2. Merge con gli altri componenti del gruppo
+> 3.
