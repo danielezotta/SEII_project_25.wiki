@@ -143,16 +143,17 @@
 > 2. Finire parte di test
 > 3. Adeguamento a supertest e errori di funzioni asincrone con timeout
 
+**Giuseppe Lamorgese:**
+> 1. Aggiunti vari testing delle api implementate nel primo sprint
+> 2. Completare il testing delle due api 'ottieni prodotti di un utente' e 'ottieni gli ordini di un utente'
+> 3. Alcuni problemi sui casi limite di alcune variabili
+
 ### 10/12/2020
 **Daniele Dalla Rosa:**
 > 1. Completati parte API e UI di review, completati test sulle review
 > 2. Commentare il codice
 > 3. Problemi con i test e con la modifica delle review
 
-**Alex Strappazzon:**
-> 1. Controllo codice e commentare
-> 2. Merge con gli altri componenti del gruppo
-> 3. 
 
 ### 11/12/2020
 **Daniele Dalla Rosa:**
@@ -160,7 +161,7 @@
 > 2. Fare il merge con gli altri componenti del gruppo
 > 3. 
 
-**Alex Strappazzon:**
-> 1. Ultiriori test UI/API e commenti
-> 2. Merge con gli altri componenti del gruppo
-> 3.
+**Giuseppe Lamorgese:**
+> 1. Implementate tutte le funzioni di testing
+> 2. "Convertire" il testing in supertesting
+> 3. Nessun problema
