@@ -148,3 +148,9 @@
 > 1. Completati parte API e UI di review, completati test sulle review
 > 2. Commentare il codice
 > 3. Problemi con i test e con la modifica delle review
+
+### 11/12/2020
+**Daniele Dalla Rosa:**
+> 1. Commentato il codice
+> 2. Fare il merge con gli altri componenti del gruppo
+> 3. 
