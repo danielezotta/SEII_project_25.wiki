@@ -154,6 +154,10 @@
 > 2. Commentare il codice
 > 3. Problemi con i test e con la modifica delle review
 
+**Daniele Zotta**
+> 1. Proseguito con i test
+> 2. Sicurezza password
+> 3. Problemi con supertest
 
 ### 11/12/2020
 **Daniele Dalla Rosa:**
@@ -165,3 +169,8 @@
 > 1. Implementate tutte le funzioni di testing
 > 2. "Convertire" il testing in supertesting
 > 3. Nessun problema
+
+**Daniele Zotta**
+> 1. Finito test
+> 2. Controllare codice per merge e sicurezza password
+> 3. Assenza connessione tutto il giorno
