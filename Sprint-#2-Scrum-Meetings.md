@@ -17,12 +17,12 @@
 > 2. Completare la gestione del token
 > 3. Errori nella funzione di gestione del fetching dei parametri
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Aggiunto attributo amount agli ordini e aggiustamento dei test a riguardo
 > 2. Cominciare funzione di aggiungere prodotti al carrello
 > 3. Problemi di sincronizzazione e ordini nei test
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Finita parte REST carrello e aggiornata navbar
 > 2. Implementare DB
 > 3. Problemi nella gestione errori
@@ -38,12 +38,12 @@
 > 2. Realizzazione API per la visualizzazione degli ordini e dei prodotti pubblicati da un utente
 > 3. Nessun problema
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Aggiunto bottone per aggiungere un prodotto nel carrello
 > 2. Funzioni per controllare e vendere ogni prodotto nel carrello
 > 3. Problemi tra l'uso di bootstrap, javascript e HTML
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Implementato DB e iniziata UI carrello
 > 2. Modifica e eliminazione carrello
 > 3. Problemi con cards e javascript
@@ -59,12 +59,12 @@
 > 2. Creare la UI per visualizzare i prodotti messi in vendita da utente
 > 3. Nessun problema
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Iniziata parte di acquisto carrello
 > 2. Aggiungere controlli dei prodotti non più disponibili
 > 3. Problemi con doppi invi di risposte da parte del server
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Finita la parte grafica e aggiunti feedback
 > 2. Terminare modifica e eliminazione da carrello
 > 3. Errori in console di dubbia provenienza
@@ -75,12 +75,12 @@
 > 2. Implementare il front-end dell'eliminazione di un prodotto
 > 3. Qualche problema di poco conto su alcune funzioni javascript utilizzate
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Finito API per l'acquisto di tutti i prodotti del carrello
 > 2. Completare la parte UI riguardo la parte del carrello
 > 3. Problemi di sincronizzazione del uso delle funzioni mongoose per la communicazione con il database
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Modificata navbar su richiesta team e funzione eliminazione
 > 2. Testare e finire eliminazione prodotto dal carrello
 > 3. Problemi con l'interazione tra il documento e javascript
@@ -96,12 +96,12 @@
 > 2. Realizzare il front-end degli ordini
 > 3. Alcuni problemi nel passare dei parametri ad una modal html
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Finito UI parte dell'acquisto di tutti i prodotti del carrello
 > 2. Creare Test riguardo funzioni per POST e POST id
 > 3. Problemi con conflitti di bootstrap
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Finita eliminazione e modifiche UI
 > 2. Aggiungere conferma eliminazione prodotto dal carrello
 > 3. Piccole difficoltà con gestione errori
@@ -117,12 +117,12 @@
 > 2. Realizzare il testing delle api
 > 3. Alcuni problemi nell'eseguire una put
 
-**Alex Strappazzon**
+**Alex Strappazzon:**
 > 1. Fatto test per aggiunta di un prodotto nel carrello e dell'acquisto del prodotto
 > 2. Completare e fare merge della parte del carrello 
 > 3. Problemi generalmente di distrazione
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Terminata parte conferma eliminazione e aggiornamento totale
 > 2. Testing e merge carrello
 > 3. Problemi di passaggio parametri in javascript
@@ -143,7 +143,7 @@
 > 2. Commentare in modo più chiaro le funzioni
 > 3. Problemi con i test
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Iniziata parte di test
 > 2. Finire parte di test
 > 3. Adeguamento a supertest e errori di funzioni asincrone con timeout
@@ -159,7 +159,7 @@
 > 2. 
 > 3. 
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Proseguito con i test
 > 2. Sicurezza password
 > 3. Problemi con supertest
@@ -180,7 +180,7 @@
 > 2. 
 > 3. 
 
-**Daniele Zotta**
+**Daniele Zotta:**
 > 1. Finito test
 > 2. Controllare codice per merge e sicurezza password
 > 3. Assenza connessione tutto il giorno
