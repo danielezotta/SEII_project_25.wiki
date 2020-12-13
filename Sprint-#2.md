@@ -11,7 +11,11 @@ L'obiettivo del secondo sprint è di implementare tutte le funzionalità descrit
 
 ### Sprint
 
+Problemi emersi, divisione lavoro
+
 [Test cases](https://docs.google.com/spreadsheets/d/114qSnFoZfYATYUKHI6lyS8ZSSoSoursry6R5LsLv0I8/edit#gid=1195671412) (divisi per fogli)
+
+burndown chart
 
 ### Sprint Demo
 
