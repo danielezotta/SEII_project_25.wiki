@@ -11,7 +11,7 @@ L'obiettivo del secondo sprint è di implementare tutte le funzionalità descrit
 
 ### Sprint
 
-[Test cases](https://docs.google.com/spreadsheets/d/114qSnFoZfYATYUKHI6lyS8ZSSoSoursry6R5LsLv0I8/edit#gid=1195671412)
+[Test cases](https://docs.google.com/spreadsheets/d/114qSnFoZfYATYUKHI6lyS8ZSSoSoursry6R5LsLv0I8/edit#gid=1195671412) (divisi per fogli)
 
 ### Sprint Demo
 
