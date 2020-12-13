@@ -184,3 +184,10 @@
 > 1. Finito test
 > 2. Controllare codice per merge e sicurezza password
 > 3. Assenza connessione tutto il giorno
+
+
+### 12/12/2020
+**Daniele Dalla Rosa:**
+> 1. Controllo codice e controllo documentazione API
+> 2. Fare il merge con gli altri componenti del gruppo
+> 3. 
