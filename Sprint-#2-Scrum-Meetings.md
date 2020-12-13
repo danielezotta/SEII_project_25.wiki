@@ -112,15 +112,15 @@
 > 2. Completare i test e implementare UI per DELETE review
 > 3. Problemi con i test
 
-**Alex Strappazzon**
-> 1. Fatto test per aggiunta di un prodotto nel carrello e dell'acquisto del prodotto
-> 2. Completare e fare merge della parte del carrello 
-> 3. Problemi generalmente di distrazione
-
 **Giuseppe Lamorgese:**
 > 1. Realizzato il front-end della visualizzazione degli ordini e modificata l'eliminazione dei prodotti
 > 2. Realizzare il testing delle api
 > 3. Alcuni problemi nell'eseguire una put
+
+**Alex Strappazzon**
+> 1. Fatto test per aggiunta di un prodotto nel carrello e dell'acquisto del prodotto
+> 2. Completare e fare merge della parte del carrello 
+> 3. Problemi generalmente di distrazione
 
 **Daniele Zotta**
 > 1. Terminata parte conferma eliminazione e aggiornamento totale
@@ -133,6 +133,11 @@
 > 2. Implementare UI per DELETE review, iniziare User Story modifica review
 > 3. Problemi con i test
 
+**Giuseppe Lamorgese:**
+> 1. Aggiunti vari testing delle api implementate nel primo sprint
+> 2. Completare il testing delle due api 'ottieni prodotti di un utente' e 'ottieni gli ordini di un utente'
+> 3. Alcuni problemi sui casi limite di alcune variabili
+
 **Alex Strappazzon:**
 > 1. Completato test parte aggiunta prodotto nel carrello e acquisto prodotti nel carrello 
 > 2. Commentare in modo più chiaro le funzioni
@@ -143,16 +148,16 @@
 > 2. Finire parte di test
 > 3. Adeguamento a supertest e errori di funzioni asincrone con timeout
 
-**Giuseppe Lamorgese:**
-> 1. Aggiunti vari testing delle api implementate nel primo sprint
-> 2. Completare il testing delle due api 'ottieni prodotti di un utente' e 'ottieni gli ordini di un utente'
-> 3. Alcuni problemi sui casi limite di alcune variabili
-
 ### 10/12/2020
 **Daniele Dalla Rosa:**
 > 1. Completati parte API e UI di review, completati test sulle review
 > 2. Commentare il codice
 > 3. Problemi con i test e con la modifica delle review
+
+**Alex Strappazzon:**
+> 1. Controllo codice e commenti
+> 2. 
+> 3. 
 
 **Daniele Zotta**
 > 1. Proseguito con i test
@@ -169,6 +174,11 @@
 > 1. Implementate tutte le funzioni di testing
 > 2. "Convertire" il testing in supertesting
 > 3. Nessun problema
+
+**Alex Strappazzon:**
+> 1. Controllo codice e commenti
+> 2. 
+> 3. 
 
 **Daniele Zotta**
 > 1. Finito test
