@@ -11,3 +11,11 @@ User story 5
 
 * ### sellproduct: Beppe99993
 User story 6
+
+* ### addAndBuyCart: AStrap
+
+* ### myProductsAndOrders: Beppe99993
+
+* ### reviews: Dan77111
+
+* ### viewandeditcart: danielezotta
