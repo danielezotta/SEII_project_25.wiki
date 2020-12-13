@@ -191,3 +191,14 @@
 > 1. Controllo codice e controllo documentazione API
 > 2. Fare il merge con gli altri componenti del gruppo
 > 3. 
+
+**Giuseppe Lamorgese:**
+> 1. Modificate tutte le funzioni di testing utilizzando supertest e aggiunti alcuni commenti
+> 2. Mergiare il mio branch con il main
+> 3. Nessun problema
+
+### 13/12/2020
+**Giuseppe Lamorgese:**
+> 1. Aggiunto un controllo sull'id malformato in alcune api e mergiato il mio branch con il main
+> 2. Effettuare test generali sulla versione finale del progetto e completare tutta la documentazione
+> 3. Nessun problema
