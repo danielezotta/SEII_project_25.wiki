@@ -13,9 +13,13 @@ User story 5
 User story 6
 
 * ### addAndBuyCart: AStrap
+User story
 
 * ### myProductsAndOrders: Beppe99993
+User story
 
 * ### reviews: Dan77111
+User story
 
 * ### viewandeditcart: danielezotta
+User story
