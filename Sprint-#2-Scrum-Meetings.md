@@ -190,7 +190,7 @@
 **Daniele Dalla Rosa:**
 > 1. Controllo codice e controllo documentazione API
 > 2. Fare il merge con gli altri componenti del gruppo
-> 3. 
+> 3. Nessun problema
 
 **Giuseppe Lamorgese:**
 > 1. Modificate tutte le funzioni di testing utilizzando supertest e aggiunti alcuni commenti
@@ -201,4 +201,9 @@
 **Giuseppe Lamorgese:**
 > 1. Aggiunto un controllo sull'id malformato in alcune api e mergiato il mio branch con il main
 > 2. Effettuare test generali sulla versione finale del progetto e completare tutta la documentazione
+> 3. Nessun problema
+
+**Daniele Dalla Rosa:**
+> 1. Merge con gli altri componenti
+> 2. 
 > 3. Nessun problema
