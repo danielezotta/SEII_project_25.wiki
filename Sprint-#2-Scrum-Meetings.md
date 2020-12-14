@@ -202,6 +202,11 @@
 > 2. 
 > 3. 
 
+**Daniele Zotta:**
+> 1. Sicurezza password
+> 2. Controllare codice per merge
+> 3. Assenza connessione tutto il giorno
+
 ### 13/12/2020
 **Giuseppe Lamorgese:**
 > 1. Aggiunto un controllo sull'id malformato in alcune api e mergiato il mio branch con il main
@@ -218,8 +223,13 @@
 > 2. 
 > 3. 
 
+**Daniele Zotta:**
+> 1. Controllato codice per merge e effettuato merge
+> 2. Problemi di collisioni
+> 3. Finire documentazione
+
 ### 14/12/2020
 **Tutto il team:**
 > 1. Completato la documentazione ed effettuato il deploy
-> 2. 
+> 2. Sprint retrospective
 > 3. Problemi interazione Travis e Heroku
