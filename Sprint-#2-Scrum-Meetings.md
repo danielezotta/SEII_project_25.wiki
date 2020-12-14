@@ -207,3 +207,9 @@
 > 1. Merge con gli altri componenti
 > 2. 
 > 3. Nessun problema
+
+### 14/12/2020
+**Giuseppe Lamorgese:**
+> 1. Completata la documentazione e il deploying
+> 2. Nulla
+> 3. Nessun problema
