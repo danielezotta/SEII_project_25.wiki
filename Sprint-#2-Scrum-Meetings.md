@@ -197,6 +197,11 @@
 > 2. Mergiare il mio branch con il main
 > 3. Nessun problema
 
+**Alex Strappazzon:**
+> 1. Controllo codice e commenti
+> 2. 
+> 3. 
+
 ### 13/12/2020
 **Giuseppe Lamorgese:**
 > 1. Aggiunto un controllo sull'id malformato in alcune api e mergiato il mio branch con il main
@@ -208,8 +213,13 @@
 > 2. 
 > 3. Nessun problema
 
+**Alex Strappazzon:**
+> 1. Merge con gli altri componenti
+> 2. 
+> 3. 
+
 ### 14/12/2020
-**Giuseppe Lamorgese:**
-> 1. Completata la documentazione e effettuato il deploy
-> 2. Nulla
-> 3. Nessun problema
+**Tutto il team:**
+> 1. Completato la documentazione ed effettuato il deploy
+> 2. 
+> 3. Problemi interazione Travis e Heroku
