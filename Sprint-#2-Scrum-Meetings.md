@@ -210,6 +210,6 @@
 
 ### 14/12/2020
 **Giuseppe Lamorgese:**
-> 1. Completata la documentazione e il deploying
+> 1. Completata la documentazione e effettuato il deploying
 > 2. Nulla
 > 3. Nessun problema
