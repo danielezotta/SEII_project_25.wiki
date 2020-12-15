@@ -233,3 +233,7 @@
 > 1. Completato la documentazione ed effettuato il deploy
 > 2. Sprint retrospective
 > 3. Problemi interazione Travis e Heroku
+
+### 15/12/2020
+**Tutto il team:**
+> 1. Sprint Retrospective
