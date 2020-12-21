@@ -4,7 +4,9 @@
 
 **GitHub repository** : [https://github.com/danielezotta/SEII_project_25](https://github.com/danielezotta/SEII_project_25)
 
-**Apiary**: https://app.apiary.io/oas35/
+**Heoku** : [https://se2-project-25.herokuapp.com/](https://se2-project-25.herokuapp.com/)
+
+**Apiary** : [https://app.apiary.io/oas35/](https://app.apiary.io/oas35/)
 
 **Team members**
 * Alex Strappazzon
